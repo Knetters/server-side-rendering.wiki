@@ -5,5 +5,12 @@ Samen met een aantal andere studenten zijn we in gesprek gegaan met Milan in de 
 
 > #17 As a commentator I want to be able to see information about a player, so I can enrich my commentary during the live stream.
 
-![Screenshot_1](https://user-images.githubusercontent.com/60781257/224022989-6c1cccb4-706e-4bd4-b004-8755df8d90ac.png)
+Ik heb er voor gekozen om ze allebei te gaan uitwerken maar mijn eerste focus ligt op nummer 14.
+
+Er is ook een video meegeleverd met het huidige systeem waar de opdrachtgever mee werkt. Hieruit heb ik wat informatie kunnen halen. Dit is een screenshot van het systeem wat momenteel gebruikt wordt.
+
 ![Screenshot_3](https://user-images.githubusercontent.com/60781257/224022994-fc2ec82d-b868-4ea9-8f8f-fe7374c1fc2d.png)
+
+## Ontwerpen
+![Screenshot_1](https://user-images.githubusercontent.com/60781257/224022989-6c1cccb4-706e-4bd4-b004-8755df8d90ac.png)
+
