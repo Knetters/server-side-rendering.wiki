@@ -1,9 +1,9 @@
 ## Debriefing van Thomas Scheepers voor Ulti.TV (commentators dashboard)
 
-•	Ulti.TV
-•	Milan van den Bovenkamp
-•	Gestart op: 06-03-2023
-•	Oplevering op: 17-03-2023
+* Ulti.TV
+* Milan van den Bovenkamp
+* Gestart op: 06-03-2023
+* Oplevering op: 17-03-2023
 
 ## Achtergrondinformatie
 Ulti.TV streamt live wedstrijden en video’s van de sport Ultimate Frisbee op het internet. Om de score bij te houden is er een webapplicatie gemaakt waar de commentators informatie uit kunnen halen.
@@ -18,8 +18,8 @@ Het huidige systeem is sinds 2018 niet meer veel geüpdate en daardoor is het nu
 ## Oplevering
 De volgende onderdelen worden geleverd bij de oplevering
 
-•	Een visueel aantrekkelijk overzicht van een dashboard waar de wedstrijd op kan worden getoond.
-•	Een werkende webapplicatie waarbij de date wordt opgehaald uit een API.
-•	Duidelijke node.js en ejs code.
+* Een visueel aantrekkelijk overzicht van een dashboard waar de wedstrijd op kan worden getoond.
+* Een werkende webapplicatie waarbij de date wordt opgehaald uit een API.
+* Duidelijke node.js en ejs code.
 
 Mijn GitHub repository is hier te vinden: https://github.com/Knetters/server-side-rendering en dit is een live link van mijn project: https://weak-puce-bonobo-shoe.cyclic.app/
