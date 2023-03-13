@@ -1,5 +1,5 @@
 ## Analyse
-Samen met een aantal andere studenten zijn we in gesprek gegaan met Milan in de tafeltennis ruimte en met Tom doormiddel van een videogesprek. De opdracht is duidelijk gemaakt en we hebben de kans gehad om vragen te stellen om vanuit daar een debriefing te schijven. [Hier](https://github.com/Knetters/server-side-rendering/wiki/Debriefing)is mijn debriefing te vinden. Er zijn twee user story's beschikbaar voor ons. Dit zijn:
+Samen met een aantal andere studenten zijn we in gesprek gegaan met Milan in de tafeltennis ruimte en met Tom doormiddel van een videogesprek. De opdracht is duidelijk gemaakt en we hebben de kans gehad om vragen te stellen om vanuit daar een debriefing te schijven. [Hier](https://github.com/Knetters/server-side-rendering/wiki/Debriefing) is mijn debriefing te vinden. Er zijn twee user story's beschikbaar voor ons. Dit zijn:
 
 > #14 As a commentator I want to be able to see the basic details about a single game I will be commentating on, so that I can prepare in advance
 
