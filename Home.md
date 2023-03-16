@@ -52,7 +52,7 @@ Iets waar ik dacht dat ik lang mee bezig zou zijn maar wat enorm erg meeviel was
 
 ![image](https://user-images.githubusercontent.com/60781257/225570428-c28bf60f-988e-44a3-9242-f96a05a5a5e8.png)
 
-Er zit best veel logica in en eerst snapte ik niet helemaal hoe het in elkaar zat. Het zit zo; Wanneer team 1 een punt maakt als ze offensief spelen wordt de kleur donker groen. Als ze een punt maken terwijl ze verdedigen wordt de kleur light groen. Als team 1 een punt verliest wanneer ze verdedigen wordt de kleur donker rood en als team 1 verliest wanneer ze offensief spelen wordt de kleur licht rood.
+Er zit best veel logica in en eerst snapte ik niet helemaal hoe het in elkaar zat. Het zit zo; Wanneer team 1 een punt maakt als ze offensief spelen wordt de kleur donker groen. Als ze een punt maken terwijl ze verdedigen wordt de kleur light groen. Als team 1 een punt verliest wanneer ze verdedigen wordt de kleur donker rood en als team 1 verliest wanneer ze offensief spelen wordt de kleur licht rood. Dit is het zelfde voor team 2 natuurlijk.
 
 Met een hoop if else statements heb ik dit werkend gekregen. Ik ben er van overtuigt dat dit makkelijker kan maar zo werkt het voor nu goed:
 
