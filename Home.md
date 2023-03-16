@@ -50,4 +50,44 @@ app.get('/', async function (request, response) {
 
 Zo kan je in de view data ophalen doormiddel van `data1.player` en ``data2.score` te schrijven. Heel handig. Er is ook nog ruimte voor een derde, vierde, vijfde enz.
 
+Iets waar ik dacht dat ik lang mee bezig zou zijn maar wat enorm erg meeviel was het maken van de score:
 
+![image](https://user-images.githubusercontent.com/60781257/225570428-c28bf60f-988e-44a3-9242-f96a05a5a5e8.png)
+
+Er zit best veel logica in en eerst snapte ik niet helemaal hoe het in elkaar zat. Het zit zo; Wanneer team 1 een punt maakt als ze offensief spelen wordt de kleur donker groen. Als ze een punt maken terwijl ze verdedigen wordt de kleur light groen. Als team 1 een punt verliest wanneer ze verdedigen wordt de kleur donker rood en als team 1 verliest wanneer ze offensief spelen wordt de kleur licht rood.
+
+Met een hoop if else statements heb ik dit werkend gekregen. Ik ben er van overtuigt dat dit makkelijker kan maar zo werkt het voor nu goed:
+
+```
+<% data2.scoredPoints.forEach(point => { %>
+                                            <% if (point.scored === point.team1Name) { %>
+                                                <% if (point.team1OorD === "O") { %>
+                                                    <tr class="score-info-team-1 dark-green">
+                                                        <td><%= point.team1Passes %></td>
+                                                        <td><%= point.team1Turnovers %></td>
+                                                        <td><%= point.team1OorD %></td>
+                                                    </tr>
+                                                <% } else {%>
+                                                    <tr class="score-info-team-1 green">
+                                                        <td><%= point.team1Passes %></td>
+                                                        <td><%= point.team1Turnovers %></td>
+                                                        <td><%= point.team1OorD %></td>
+                                                    </tr>
+                                                <% } %>
+                                            <% } else { %>
+                                                <% if (point.team1OorD === "D") { %>
+                                                    <tr class="score-info-team-1 dark-red">
+                                                        <td><%= point.team1Passes %></td>
+                                                        <td><%= point.team1Turnovers %></td>
+                                                        <td><%= point.team1OorD %></td>
+                                                    </tr>
+                                                <% } else {%>
+                                                    <tr class="score-info-team-1 red">
+                                                        <td><%= point.team1Passes %></td>
+                                                        <td><%= point.team1Turnovers %></td>
+                                                        <td><%= point.team1OorD %></td>
+                                                    </tr>
+                                                <% } %>
+                                            <% } %>
+                                        <% }) %>
+```
