@@ -105,5 +105,7 @@ Er zit nu een if statement in de /playerinfo zodat er geen lange error ontstaat 
 <% } %>
 ```
 
+Ik had ook een probleempje met Cyclic. Blijkbaar is localhost minder gevoelig voor hoofdletters en cyclic meer. Ik had mijn route playerinfo met een kleine lekker i geschereven. Het bestand heet playerInfo met een grote letter i. Wanneer ik hem run in localhost werkt alles prima maar op de live server van cyclic kreeg ik een foutmelding dat de view helemaal niet bestond. Heel typisch.
+
 ## 📯 Integreren
 Omdat mijn website met node.js gemaakt is kan GitHub pages niet de website correct inladen. Doormiddel van [Cyclic](https://app.cyclic.sh/#/ ) wordt `npm start` in de serveromgeving uitgevoerd en kan je de website bekijken!
