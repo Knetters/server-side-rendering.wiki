@@ -1,4 +1,4 @@
-## Analyse
+## 📯 Analyse
 Samen met een aantal andere studenten zijn we in gesprek gegaan met Milan in de tafeltennis ruimte en met Tom doormiddel van een videogesprek. De opdracht is duidelijk gemaakt en we hebben de kans gehad om vragen te stellen om vanuit daar een debriefing te schijven. [Hier](https://github.com/Knetters/server-side-rendering/wiki/Debriefing) is mijn debriefing te vinden. Er zijn twee user story's beschikbaar voor ons. Dit zijn:
 
 > #14 As a commentator I want to be able to see the basic details about a single game I will be commentating on, so that I can prepare in advance
@@ -11,16 +11,14 @@ Er is ook een video meegeleverd met het huidige systeem waar de opdrachtgever me
 
 ![Screenshot_3](https://user-images.githubusercontent.com/60781257/224022994-fc2ec82d-b868-4ea9-8f8f-fe7374c1fc2d.png)
 
-## Ontwerpen
-
+## 📯 Ontwerpen
 Het ontwerpen was een uitdaging. Dit is omdat je best veel real time informatie wil laten zien op één scherm. Hoe doe je dit nu het beste? Ik had van het huidige systeem een screenshot gemaakt zodat ik wist welke onderdelen ik zou moeten toevoegen in mijn ontwerp. Spelers, score en een overzicht. Je moet natuurlijk onderscheid kunnen maken van de twee teams en je wil in één oogomslag kunnen zien wat waar gebeurt en hoe het spel verloopt.
 
 Ik heb gekozen een grid te gebruiken waar ieder vakje een eigen functie heeft. Hier is een digitale tekening van mijn ontwerp:
 
 ![Screenshot_1](https://user-images.githubusercontent.com/60781257/224022989-6c1cccb4-706e-4bd4-b004-8755df8d90ac.png)
 
-## Bouwen
-
+## 📯 Bouwen
 Omdat ik zin had in het project was ik al best snel begonnen met bouwen. Via een website heb ik het grid wat ik had ontworpen in code vertaald zodat ik het kon gebruiken in mijn EJS bestand. 
 
 ![image](https://user-images.githubusercontent.com/60781257/225567100-1bdb411a-0714-4251-8594-d5d2e0f34992.png)
@@ -92,8 +90,7 @@ Met een hoop if else statements heb ik dit werkend gekregen. Ik ben er van overt
 <% }) %>
 ```
 
-## Testen
-
+## 📯 Testen
 Ik wilde graag nog even een /playerinfo pagina maken puur omdat ik wilde weten hoe het werkt. Ik heb naar de code van Justus gekeken die hij heeft gemaakt aan het begin van dit project. We hebben een api gekregen voor speler info van de speler met het Id 8607. Wanneer je op de speler klikt met dat Id (Pete Phuller) dan krijg je zijn speler informatie te zien. Dit gebeurt echter alleen als je op het speler kaartje van Pete klikt en anders krijg je een hele lange enge error. Ik zat een tijdje met de error en toen kwam ik er achter dat je alleen maar op het speler kaartje van Pete kan klikken omdat alleen daar een api voor gemaakt is met zijn Id. 
 
 Er zit nu een if statement in de /playerinfo zodat er geen lange error ontstaat als er geen data is:
@@ -107,3 +104,6 @@ Er zit nu een if statement in de /playerinfo zodat er geen lange error ontstaat 
     <% }) %>
 <% } %>
 ```
+
+## 📯 Integreren
+Omdat mijn website met node.js gemaakt is kan GitHub pages niet de website correct inladen. Doormiddel van [Cyclic](https://app.cyclic.sh/#/ ) wordt `npm start` in de serveromgeving uitgevoerd en kan je de website bekijken!
