@@ -60,34 +60,34 @@ Met een hoop if else statements heb ik dit werkend gekregen. Ik ben er van overt
 
 ```
 <% data2.scoredPoints.forEach(point => { %>
-                                            <% if (point.scored === point.team1Name) { %>
-                                                <% if (point.team1OorD === "O") { %>
-                                                    <tr class="score-info-team-1 dark-green">
-                                                        <td><%= point.team1Passes %></td>
-                                                        <td><%= point.team1Turnovers %></td>
-                                                        <td><%= point.team1OorD %></td>
-                                                    </tr>
-                                                <% } else {%>
-                                                    <tr class="score-info-team-1 green">
-                                                        <td><%= point.team1Passes %></td>
-                                                        <td><%= point.team1Turnovers %></td>
-                                                        <td><%= point.team1OorD %></td>
-                                                    </tr>
-                                                <% } %>
-                                            <% } else { %>
-                                                <% if (point.team1OorD === "D") { %>
-                                                    <tr class="score-info-team-1 dark-red">
-                                                        <td><%= point.team1Passes %></td>
-                                                        <td><%= point.team1Turnovers %></td>
-                                                        <td><%= point.team1OorD %></td>
-                                                    </tr>
-                                                <% } else {%>
-                                                    <tr class="score-info-team-1 red">
-                                                        <td><%= point.team1Passes %></td>
-                                                        <td><%= point.team1Turnovers %></td>
-                                                        <td><%= point.team1OorD %></td>
-                                                    </tr>
-                                                <% } %>
-                                            <% } %>
-                                        <% }) %>
+    <% if (point.scored === point.team1Name) { %>
+        <% if (point.team1OorD === "O") { %>
+            <tr class="score-info-team-1 dark-green">
+                <td><%= point.team1Passes %></td>
+                <td><%= point.team1Turnovers %></td>
+                <td><%= point.team1OorD %></td>
+            </tr>
+        <% } else {%>
+            <tr class="score-info-team-1 green">
+                <td><%= point.team1Passes %></td>
+                <td><%= point.team1Turnovers %></td>
+                <td><%= point.team1OorD %></td>
+            </tr>
+        <% } %>
+    <% } else { %>
+        <% if (point.team1OorD === "D") { %>
+            <tr class="score-info-team-1 dark-red">
+                <td><%= point.team1Passes %></td>
+                <td><%= point.team1Turnovers %></td>
+                <td><%= point.team1OorD %></td>
+            </tr>
+        <% } else {%>
+            <tr class="score-info-team-1 red">
+                <td><%= point.team1Passes %></td>
+                <td><%= point.team1Turnovers %></td>
+                <td><%= point.team1OorD %></td>
+            </tr>
+        <% } %>
+    <% } %>
+<% }) %>
 ```
