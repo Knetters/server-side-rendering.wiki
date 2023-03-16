@@ -19,5 +19,23 @@ Ik heb gekozen een grid te gebruiken waar ieder vakje een eigen functie heeft. H
 
 ![Screenshot_1](https://user-images.githubusercontent.com/60781257/224022989-6c1cccb4-706e-4bd4-b004-8755df8d90ac.png)
 
+## Bouwen
+
+Omdat ik zin had in het project was ik al best snel begonnen met bouwen. Via een website heb ik het grid wat ik had ontworpen in code vertaald zodat ik het kon gebruiken in mijn EJS bestand. 
+
 ![image](https://user-images.githubusercontent.com/60781257/225567100-1bdb411a-0714-4251-8594-d5d2e0f34992.png)
+
+Het opzetten van een goed Node.js bestand gaat makkelijker. In package.json moest ik `"type": "module",` neerzetten zodat de packages gebruikt konden worden. Daarna heb ik `"start": "node app.js",` veranderd in `"start": "node index.js",`. Ik had natuurlijk ook mijn index.ejs in app.ejs kunnen veranderen maar dit leek me prima.
+
+Al snel schreef ik een loop om de spelers in de grid te zetten. Omdat je twee teams hebt heb je ook twee sets aan spelers. Dit onderscheid kan je vinden in de api. De regel `<% data1.team1Players.forEach(player => { %>` laat de spelers van team één zien en `<% data1.team2Players.forEach(player => { %>` de spelers van team twee.
+
+Wanneer ik de score in EJS wilde laten zien moest ik een tweede api meesturen naar de view. Ik heb een tijd zitten proberen het te laten werken tot dat ik een antwoord op stack overflow zag.
+
+```
+const urls = [
+  'https://raw.githubusercontent.com/fdnd-agency/ultitv/main/api/game/943.json',
+  'https://raw.githubusercontent.com/fdnd-agency/ultitv/main/api/game/943/statistics.json',
+];
+```
+
 
