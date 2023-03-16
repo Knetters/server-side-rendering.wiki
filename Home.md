@@ -31,11 +31,23 @@ Al snel schreef ik een loop om de spelers in de grid te zetten. Omdat je twee te
 
 Wanneer ik de score in EJS wilde laten zien moest ik een tweede api meesturen naar de view. Ik heb een tijd zitten proberen het te laten werken tot dat ik een antwoord op stack overflow zag.
 
+Hier geef je de api's aan die je wil fetchen:
 ```
 const urls = [
   'https://raw.githubusercontent.com/fdnd-agency/ultitv/main/api/game/943.json',
   'https://raw.githubusercontent.com/fdnd-agency/ultitv/main/api/game/943/statistics.json',
 ];
 ```
+
+Hier worden ze gecombineerd:
+```
+app.get('/', async function (request, response) {
+  const [data1, data2] = await Promise.all(urls.map(fetchJson));
+  const data = {data1, data2};
+  response.render('index', data);
+});
+```
+
+Zo kan je in de view data ophalen doormiddel van `data1.player` en ``data2.score` te schrijven. Heel handig. Er is ook nog ruimte voor een derde, vierde, vijfde enz.
 
 
