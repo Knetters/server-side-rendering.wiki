@@ -91,3 +91,19 @@ Met een hoop if else statements heb ik dit werkend gekregen. Ik ben er van overt
     <% } %>
 <% }) %>
 ```
+
+## Testen
+
+Ik wilde graag nog even een /playerinfo pagina maken puur omdat ik wilde weten hoe het werkt. Ik heb naar de code van Justus gekeken die hij heeft gemaakt aan het begin van dit project. We hebben een api gekregen voor speler info van de speler met het Id 8607. Wanneer je op de speler klikt met dat Id (Pete Phuller) dan krijg je zijn speler informatie te zien. Dit gebeurt echter alleen als je op het speler kaartje van Pete klikt en anders krijg je een hele lange enge error. Ik zat een tijdje met de error en toen kwam ik er achter dat je alleen maar op het speler kaartje van Pete kan klikken omdat alleen daar een api voor gemaakt is met zijn Id. 
+
+Er zit nu een if statement in de /playerinfo zodat er geen lange error ontstaat als er geen data is:
+```
+<% if (Object.keys(data).length === 0) { %>
+    <p>No data available.</p>
+<% } else { %>
+    <% data.forEach(info => { %>
+        <h3 id="title"><%= info.title %></h3>
+        <p id="answer"><%= info.content %></p>
+    <% }) %>
+<% } %>
+```
