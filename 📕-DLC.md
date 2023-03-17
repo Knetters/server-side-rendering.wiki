@@ -58,7 +58,7 @@ Er zit best veel logica in en eerst snapte ik niet helemaal hoe het in elkaar za
 
 Met een hoop if else statements heb ik dit werkend gekregen. Ik ben er van overtuigt dat dit makkelijker kan maar zo werkt het voor nu goed:
 
-```
+```ejs
 <% data2.scoredPoints.forEach(point => { %>
     <% if (point.scored === point.team1Name) { %>
         <% if (point.team1OorD === "O") { %>
