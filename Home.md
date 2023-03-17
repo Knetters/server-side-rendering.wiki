@@ -11,6 +11,8 @@ Er is ook een video meegeleverd met het huidige systeem waar de opdrachtgever me
 
 ![Screenshot_3](https://user-images.githubusercontent.com/60781257/224022994-fc2ec82d-b868-4ea9-8f8f-fe7374c1fc2d.png)
 
+Ik ben van plan om een one page dashboard te maken met real time informatie. Ik wil zo veel mogelijk data inladen zodat dat later in de applicatie niet hoeft.
+
 ## 📯 Ontwerpen
 Het ontwerpen was een uitdaging. Dit is omdat je best veel real time informatie wil laten zien op één scherm. Hoe doe je dit nu het beste? Ik had van het huidige systeem een screenshot gemaakt zodat ik wist welke onderdelen ik zou moeten toevoegen in mijn ontwerp. Spelers, score en een overzicht. Je moet natuurlijk onderscheid kunnen maken van de twee teams en je wil in één oogomslag kunnen zien wat waar gebeurt en hoe het spel verloopt.
 
@@ -89,6 +91,8 @@ Met een hoop if else statements heb ik dit werkend gekregen. Ik ben er van overt
     <% } %>
 <% }) %>
 ```
+
+Ik wil het vlak waar de puntentelling wordt bijgehouden graag veranderen in een speler info vak wanneer de gebruiker op een speler kaartje klikt. Ik heb aan de client kant al de JavaScript geschreven met een mooie animatie er in. Later ben ik van plan dit samen te voegen met de /playerInfo
 
 ## 📯 Testen
 Ik wilde graag nog even een /playerinfo pagina maken puur omdat ik wilde weten hoe het werkt. Ik heb naar de code van Justus gekeken die hij heeft gemaakt aan het begin van dit project. We hebben een api gekregen voor speler info van de speler met het Id 8607. Wanneer je op de speler klikt met dat Id (Pete Phuller) dan krijg je zijn speler informatie te zien. Dit gebeurt echter alleen als je op het speler kaartje van Pete klikt en anders krijg je een hele lange enge error. Ik zat een tijdje met de error en toen kwam ik er achter dat je alleen maar op het speler kaartje van Pete kan klikken omdat alleen daar een api voor gemaakt is met zijn Id. 
