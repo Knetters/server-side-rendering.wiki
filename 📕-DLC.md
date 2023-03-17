@@ -29,6 +29,8 @@ Het opzetten van een goed Node.js bestand gaat makkelijker. In package.json moes
 
 Al snel schreef ik een loop om de spelers in de grid te zetten. Omdat je twee teams hebt heb je ook twee sets aan spelers. Dit onderscheid kan je vinden in de api. De regel `<% data1.team1Players.forEach(player => { %>` laat de spelers van team één zien en `<% data1.team2Players.forEach(player => { %>` de spelers van team twee.
 
+### Meerdere API's
+
 Wanneer ik de score in EJS wilde laten zien moest ik een tweede api meesturen naar de view. Ik heb een tijd zitten proberen het te laten werken tot dat ik een antwoord op stack overflow zag.
 
 Hier geef je de api's aan die je wil fetchen:
