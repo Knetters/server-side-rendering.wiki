@@ -52,6 +52,10 @@ app.get('/', async function (request, response) {
 
 Zo kan je in de view data ophalen doormiddel van `data1.player` en ``data2.score` te schrijven. Heel handig. Er is ook nog ruimte voor een derde, vierde, vijfde enz.
 
+### Bericht in discord
+
+![image](https://user-images.githubusercontent.com/60781257/229279291-05510c3d-ba22-41b2-8190-62bde174e949.png)
+
 Iets waar ik dacht dat ik lang mee bezig zou zijn maar wat enorm erg meeviel was het maken van de score:
 
 ![image](https://user-images.githubusercontent.com/60781257/225570428-c28bf60f-988e-44a3-9242-f96a05a5a5e8.png)
